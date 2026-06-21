@@ -1,0 +1,13 @@
+.venv/
+
+__pycache__/
+
+vector_store/
+
+*.pyc
+
+all_chunks.pkl
+
+.env
+
+.DS_Store
